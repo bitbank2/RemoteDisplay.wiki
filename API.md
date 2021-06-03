@@ -1,0 +1,1 @@
+The RemoteDisplay library is composed of multiple classes with a common API. The purpose is to allow your code to remain mostly unchanged, yet operate locally or remotely over various communication channels.
