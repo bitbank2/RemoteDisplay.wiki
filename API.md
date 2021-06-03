@@ -1,6 +1,6 @@
 The RemoteDisplay library is composed of a parent class (RemoteDisplay) with multiple classes. The child classes allow a common API to operate locally or remotely over various communication channels. Here are the public methods of the parent class:
 
-```
+```C
 class RemoteDisplay
 {
   public:
@@ -51,7 +51,7 @@ class RemoteDisplay
 }; // class RemoteDisplay
 ```
 Along with the following child classes:<br>
-```
+```C
 BLEDisplay
 UARTDisplay
 I2CDisplay
